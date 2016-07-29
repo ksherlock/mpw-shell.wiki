@@ -1,4 +1,4 @@
-** This is how commands are interpreted in mpw-shell **
+_This is how commands are interpreted in mpw-shell._
 
 1. Join lines and remove `#` comments
 2. parse control structures - `beginn`/`end`, `(` ... `)`, `for`/`end`, `loop`/`end`, `;`, `|`, `||`, `&&`;
